@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data files
+**/data/
+**/models/
+**/__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+**/.ipynb_checkpoints/
+
+# macOS
+.DS_Store
